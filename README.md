@@ -1,6 +1,45 @@
 # Prompt Optimization Techniques Knowledgebase
 
-This repository serves as a comprehensive knowledgebase for prompt optimization techniques, organized chronologically and thematically. Each technique is documented with its algorithmic approach, key innovations, and comparison with other methods. Original research papers are included in the `papers` directory.
+## TL;DR
+
+This repository is a comprehensive knowledgebase of prompt optimization techniques for large language models, organized chronologically from 2020 to 2025. It covers 20+ key methods spanning gradient-based approaches, reinforcement learning, evolutionary algorithms, and LLM-as-optimizer paradigms. Each technique includes algorithmic details, key innovations, and comparisons with other approaches. Original research papers are included for reference.
+
+For a complete overview, see our [Comprehensive Chronological Survey](./report.md) (report.md).
+
+## Introduction
+
+This knowledgebase serves as a structured resource for understanding the evolution of automated prompt optimization techniques for large language models. From the foundational AutoPrompt method in 2020 to cutting-edge frameworks like TextGrad in 2024, this repository documents how the field has matured from experimental discrete optimization to sophisticated neural frameworks capable of multimodal reasoning and domain-specific adaptation.
+
+The collection includes:
+- Detailed articles on 20+ prompt optimization techniques
+- Original research papers for key methods
+- Chronological organization showing the field's evolution
+- Comparisons between different approaches
+- Links to resources and implementations
+
+## Contribution & Corrections
+
+We welcome contributions and corrections to improve this knowledgebase. If you find any inaccuracies, have suggestions for improvements, or would like to add new techniques, please:
+
+1. Fork the repository
+2. Make your changes
+3. Submit a pull request with a clear description of your modifications
+
+For significant changes, please open an issue first to discuss the proposed modifications.
+
+## How to Cite
+
+If you use this knowledgebase in your research or work, please cite our comprehensive survey:
+
+```
+@misc{prompt-optimization-survey-2025,
+  author = {Anonymous},
+  title = {Automated Prompt Optimization: A Comprehensive Chronological Survey},
+  year = {2025},
+  howpublished = {\url{https://github.com/dipankar/llm-prompt-optimisation}},
+  note = {Accessed: 2025-08-28}
+}
+```
 
 ## Table of Contents
 
@@ -33,3 +72,7 @@ This repository serves as a comprehensive knowledgebase for prompt optimization 
 - [Acoustic Prompt Tuning for audio-language models](./articles/acoustic_prompt_tuning.md) (Nov 30, 2023)
 - [Prochemy: Automated code generation optimization](./articles/prochemy.md) (Mar 2025)
 - [MathPrompter: Mathematical reasoning unification](./articles/mathprompter.md) (2023)
+
+## Complete Survey
+
+For a comprehensive overview of the field's evolution, see our detailed chronological survey: [Automated Prompt Optimization: A Comprehensive Chronological Survey](./report.md)
