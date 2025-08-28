@@ -1,7 +1,8 @@
 # Prefix-Tuning: Continuous optimization emergence
 
 **Date**: January 1, 2021  
-**Institution**: Stanford University
+**Institution**: Stanford University  
+**Original Paper**: [Prefix-Tuning: Optimizing Continuous Prompts for Generation](https://arxiv.org/abs/2101.00190) [[PDF](../papers/2101.00190.pdf)]
 
 ## Algorithm
 

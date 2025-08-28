@@ -1,7 +1,8 @@
 # AutoPrompt: The pioneering breakthrough
 
 **Date**: October 29, 2020  
-**Institution**: University of California, Irvine and Berkeley
+**Institution**: University of California, Irvine and Berkeley  
+**Original Paper**: [AutoPrompt: Eliciting Knowledge from Language Models with Automatically Generated Prompts](https://arxiv.org/abs/2010.15980) [[PDF](../papers/2010.15980.pdf)]
 
 ## Algorithm
 

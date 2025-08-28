@@ -1,7 +1,8 @@
 # Pattern-Exploiting Training (PET): Template-based foundations
 
 **Date**: January 21, 2020 (arXiv), April 2021 (EACL)  
-**Institution**: LMU Munich
+**Institution**: LMU Munich  
+**Original Paper**: [Exploiting Cloze Questions for Few Shot Text Classification and Natural Language Inference](https://arxiv.org/abs/2001.07676) [[PDF](../papers/2001.07676.pdf)]
 
 ## Algorithm
 

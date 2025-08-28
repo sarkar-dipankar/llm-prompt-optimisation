@@ -1,7 +1,8 @@
 # Prompt Tuning: Scale-dependent soft prompting
 
 **Date**: April 18, 2021  
-**Institution**: Google Research
+**Institution**: Google Research  
+**Original Paper**: [The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/abs/2104.08691) [[PDF](../papers/2104.08691.pdf)]
 
 ## Algorithm
 
