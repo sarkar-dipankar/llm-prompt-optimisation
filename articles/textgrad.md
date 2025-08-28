@@ -1,7 +1,8 @@
 # TextGrad: Automatic differentiation via text
 
 **Date**: June 2024  
-**Institution**: Stanford University, Chan Zuckerberg Biohub
+**Institution**: Stanford University, Chan Zuckerberg Biohub  
+**Original Paper**: [TextGrad: Automatic "Differentiation" via Text](https://arxiv.org/abs/2406.07496) [[PDF](../papers/2406.07496.pdf)]
 
 ## Algorithm
 

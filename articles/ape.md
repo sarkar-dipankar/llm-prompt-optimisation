@@ -1,7 +1,8 @@
 # Automatic Prompt Engineer (APE): The systematic breakthrough
 
 **Date**: November 3, 2022  
-**Institution**: University of Toronto, Vector Institute, University of Waterloo
+**Institution**: University of Toronto, Vector Institute, University of Waterloo  
+**Original Paper**: [Large Language Models Are Human-Level Prompt Engineers](https://arxiv.org/abs/2211.01910) [[PDF](../papers/2211.01910.pdf)]
 
 ## Algorithm
 
