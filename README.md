@@ -1,4 +1,4 @@
-# Automated Prompt Optimization: A Comprehensive Chronological Survey
+# Automated Prompt Optimization: Technical Survey
 
 ## TL;DR
 
