@@ -17,30 +17,6 @@ The collection includes:
 - Comparisons between different approaches
 - Links to resources and implementations
 
-## Contribution & Corrections
-
-We welcome contributions and corrections to improve this knowledgebase. If you find any inaccuracies, have suggestions for improvements, or would like to add new techniques, please:
-
-1. Fork the repository
-2. Make your changes
-3. Submit a pull request with a clear description of your modifications
-
-For significant changes, please open an issue first to discuss the proposed modifications.
-
-## How to Cite
-
-If you use this knowledgebase in your research or work, please cite our comprehensive survey:
-
-```
-@misc{prompt-optimization-survey-2025,
-  author = {Anonymous},
-  title = {Automated Prompt Optimization: A Comprehensive Chronological Survey},
-  year = {2025},
-  howpublished = {\url{https://github.com/dipankar/llm-prompt-optimisation}},
-  note = {Accessed: 2025-08-28}
-}
-```
-
 ## Table of Contents
 
 ### Foundational Era: Discrete Gradient Optimization (2020-2021)
@@ -76,3 +52,27 @@ If you use this knowledgebase in your research or work, please cite our comprehe
 ## Complete Survey
 
 For a comprehensive overview of the field's evolution, see our detailed chronological survey: [Automated Prompt Optimization: A Comprehensive Chronological Survey](./report.md)
+
+## Contribution & Corrections
+
+We welcome contributions and corrections to improve this knowledgebase. If you find any inaccuracies, have suggestions for improvements, or would like to add new techniques, please:
+
+1. Fork the repository
+2. Make your changes
+3. Submit a pull request with a clear description of your modifications
+
+For significant changes, please open an issue first to discuss the proposed modifications.
+
+## How to Cite
+
+If you use this knowledgebase in your research or work, please cite our comprehensive survey:
+
+```
+@misc{prompt-optimization-survey-2025,
+  author = {Dipankar Sarkar},
+  title = {Automated Prompt Optimization: A Comprehensive Chronological Survey},
+  year = {2025},
+  howpublished = {\url{https://github.com/terraprompt/llm-prompt-optimisation}},
+  note = {Accessed: 2025-08-28}
+}
+```
