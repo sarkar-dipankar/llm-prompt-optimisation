@@ -1,5 +1,7 @@
 # Automated Prompt Optimization: Technical Survey
 
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-blue)](LICENSE)
+
 ## TL;DR
 
 This repository is a comprehensive knowledgebase of prompt optimization techniques for large language models, organized chronologically from 2020 to 2025. It covers 20+ key methods spanning gradient-based approaches, reinforcement learning, evolutionary algorithms, and LLM-as-optimizer paradigms. Each technique includes algorithmic details, key innovations, and comparisons with other approaches. Original research papers are included for reference.
@@ -76,3 +78,14 @@ If you use this knowledgebase in your research or work, please cite our comprehe
   note = {Accessed: 2025-08-28}
 }
 ```
+
+## Releasing
+
+1. Update `CHANGELOG.md`: move the `[Unreleased]` entries under a new `## [X.Y.Z] - YYYY-MM-DD` heading.
+2. Tag the release commit `vX.Y.Z` and push the tag (`git tag vX.Y.Z && git push origin vX.Y.Z`).
+3. The Release workflow publishes a GitHub Release with that changelog section as its notes. It fails if the section is missing.
+
+## License
+
+The survey text and articles are licensed under [CC BY 4.0](LICENSE) (Creative Commons Attribution 4.0 International).
+The papers in `papers/` are copies of third-party work and keep their authors' terms.
